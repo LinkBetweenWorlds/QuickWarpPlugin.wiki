@@ -4,4 +4,4 @@
 
 This is a plugin that I have been working on for my Minecraft server(Xenocraft 1.18.2).
 
-`github.com/LinkBetweenWorlds/QuickWarpPlugin/wiki/howitworks`
+How it Works`github.com/LinkBetweenWorlds/QuickWarpPlugin/wiki/how-it-works`
