@@ -5,3 +5,5 @@
 This is a plugin that I have been working on for my Minecraft server(Xenocraft 1.18.2).
 
 [How it Works](https://github.com/LinkBetweenWorlds/QuickWarpPlugin/wiki/How-the-Plugin-works)
+
+[How to use the plugin](https://github.com/LinkBetweenWorlds/WuickWarpPlugin/wiki/How-to-use)
