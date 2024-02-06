@@ -21,7 +21,7 @@ When the /warp command is used. A warp gui will open up allowing player to first
 ### Admin Commands
 /createWorldName<name> - Gives the world you are currently in a name. If the world already has a name, use /editworld.
 
-/editWorld<options>
+/editWorld<options> <br>
 Block - Changes the block type used on the warp menu. Use Minecraft materials, autofill should help. (Default: GRASS_BLOCK)
 Desc - Changes the description displayed in the warp menu. You can leave this area blank. Also try and keep the description short as it may not fit. (Default: None)
 Name - Changes the name of the world.
