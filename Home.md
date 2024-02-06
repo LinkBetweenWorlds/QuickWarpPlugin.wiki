@@ -7,9 +7,11 @@ To learn more about the plugin and the server. You can can join our [Discord](ht
 
 ## How it works
 ### Purpose
-The plugin is meant for servers that went fats travel points that can be discovered when the player finds it. 
+The plugin is meant for servers that want fast travel points that can be discovered. 
 
-Each world has their own world folder and inside is each warp points that the player has discovered. Once a player has discovered a warp point it is permanently unlocked and they will be able to travel there at any time. 
+Each world has their own world folder and inside is each warp points that the player can
+***
+ discovered. Once a player has discovered a warp point it is permanently unlocked and they will be able to travel there at any time. 
 
 ### Usage
 When the /warp command is used. A warp gui will open up allowing player to first see all the worlds then can travel to, and once they have selected a world they will be shown all the warp points they have discovered in that world. If they have not discovered the world or any warp points in that world the options will not be shown to the player.
