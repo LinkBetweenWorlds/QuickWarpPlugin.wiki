@@ -32,5 +32,10 @@ Info - Displays the current info of the world. Name, block type, description, an
 /editWarp <options> <br>
 Block - Changes the block type used on the warp menu. Use Minecraft materials, autofill should help. (Default: GRASS_BLOCK)<br><br>
 Name - Changes the name of the warp point.<br><br>
-Order - Changes the order that the warps are displayed in the warp menu. <br><br>
-Delete - Deletes the warp point. This also removes the warp point from the one's players have discovered. <br><br>
+Order - Changes the order that the warps are displayed in the warp menu.<br><br>
+Delete - Deletes the warp point. This also removes the warp point from the one's players have discovered.<br><br>
+
+/view <warps/world> <br>
+Warps - Displays all the warps in the current world. Along with info about each warp.<br><br>
+World - Displays the world and the warps in it.<br><br>
+
