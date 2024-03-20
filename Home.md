@@ -19,12 +19,18 @@ When the /warp command is used. A warp GUI will open up allowing the player to f
 /warp - Opens warp menu GUI to the player.
 
 ### Admin Commands
-/createWorldName<name> - Gives the world you are currently in a name. If the world already has a name, use /editworld.
+/createWorldName <name> - Gives the world you are currently in a name. If the world already has a name, use /editworld.
 
-/editWorld<options> <br>
-Block - Changes the block type used on the warp menu. Use Minecraft materials, autofill should help. (Default: GRASS_BLOCK)<br>
-Desc - Changes the description displayed in the warp menu. You can leave this area blank. Also, try and keep the description short as it may not fit. (Default: None)<br>
-Name - Changes the name of the world.<br>
-Order - Changes the order in which the world appears in the warp menu.<br>
-Delete - Deletes the world name. This also removes all warp points within that world. Be careful when using this command.<br>
-Info - Displays the current info of the world. Name, block type, description, and order.<br>
+/editWorld <options> <br>
+Block - Changes the block type used on the warp menu. Use Minecraft materials, autofill should help. (Default: GRASS_BLOCK)<br><br>
+Desc - Changes the description displayed in the warp menu. You can leave this area blank. Also, try and keep the description short as it may not fit. (Default: None)<br><br>
+Name - Changes the name of the world.<br><br>
+Order - Changes the order in which the world appears in the warp menu.<br><br>
+Delete - Deletes the world name. This also removes all warp points within that world. Be careful when using this command.<br><br>
+Info - Displays the current info of the world. Name, block type, description, and order.<br><br>
+
+/editWarp <options> <br>
+Block - Changes the block type used on the warp menu. Use Minecraft materials, autofill should help. (Default: GRASS_BLOCK)<br><br>
+Name - Changes the name of the warp point.<br><br>
+Order - Changes the order that the warps are displayed in the warp menu. <br><br>
+Delete - Deletes the warp point. This also removes the warp point from the one's players have discovered. <br><br>
