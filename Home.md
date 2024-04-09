@@ -39,3 +39,8 @@ Delete - Deletes the warp point. This also removes the warp point from the one's
 Warps - Displays all the warps in the current world. Along with info about each warp.<br><br>
 World - Displays the world and the warps in it.<br><br>
 
+/unlockWarp <world> <warps> <player> <unlock/lock> <br>
+World - World that warps are located in.<br><br>
+Warps - From the world selected.<br><br>
+Player - Which player who you want to unlock/lock warp for.<br><br>
+Unlock/Lock - Unlocks/Locks the warp point for player.<br><br>
